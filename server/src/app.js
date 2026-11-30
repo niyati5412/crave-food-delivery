@@ -19,7 +19,6 @@ const squadRoutes = require('./routes/squadRoutes');
 const subscriptionRoutes = require('./routes/subscriptionRoutes');
 const partyRoutes = require('./routes/partyRoutes');
 const mysteryRoutes = require('./routes/mysteryRoutes');
-const biteMatchRoutes = require('./routes/biteMatchRoutes');
 
 const app = express();
 
@@ -61,7 +60,6 @@ app.use('/api/squad', squadRoutes);
 app.use('/api/subscriptions', subscriptionRoutes);
 app.use('/api/party', partyRoutes);
 app.use('/api/mystery', mysteryRoutes);
-app.use('/api/match', biteMatchRoutes);
 
 // Catch 404
 app.use('*', (req, res) => {

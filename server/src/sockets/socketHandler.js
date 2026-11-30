@@ -212,28 +212,6 @@ function initSocket(server, clientOrigin) {
       socket.to(room).emit('squad:sync_cart', { squadCart });
     });
 
-    // BiteMatch ("Tinder for Food") Collaborative Rooms
-    socket.on('join:match', ({ sessionCode, participantName }) => {
-      if (!sessionCode) return;
-      const clean = sessionCode.trim().toUpperCase().replace(/[^A-Z0-9-]/g, '');
-      const code = clean.startsWith('MATCH-') ? clean : `MATCH-${clean}`;
-      const room = `match:${code}`;
-      socket.join(room);
-      console.log(`[Socket.IO] BiteMatch participant ${participantName || socket.user?.name || socket.id} joined ${room}`);
-      socket.to(room).emit('bitematch:participant_joined', {
-        name: participantName || socket.user?.name || 'A Friend',
-        timestamp: new Date().toISOString()
-      });
-    });
-
-    socket.on('leave:match', ({ sessionCode }) => {
-      if (sessionCode) {
-        const clean = sessionCode.trim().toUpperCase().replace(/[^A-Z0-9-]/g, '');
-        const code = clean.startsWith('MATCH-') ? clean : `MATCH-${clean}`;
-        socket.leave(`match:${code}`);
-      }
-    });
-
     socket.on('disconnect', () => {
       console.log(`[Socket.IO] Client disconnected: ${socket.id}`);
     });

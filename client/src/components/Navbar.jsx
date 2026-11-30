@@ -23,8 +23,7 @@ import {
   Calendar,
   Users,
   Dices,
-  Sparkles,
-  Heart
+  Sparkles
 } from 'lucide-react';
 
 export default function Navbar() {
@@ -204,19 +203,6 @@ export default function Navbar() {
                 >
                   <Compass className="w-4 h-4 flex-shrink-0" />
                   <span>Restaurants</span>
-                </Link>
-
-                <Link
-                  to="/match"
-                  className={`flex items-center gap-1.5 px-2.5 py-1 rounded-full border transition-all whitespace-nowrap ${
-                    location.pathname.startsWith('/match')
-                      ? 'bg-rose-50 border-rose-300 text-rose-700 font-bold shadow-2xs'
-                      : 'hover:bg-rose-50/80 border-rose-200/80 text-rose-600 font-semibold'
-                  }`}
-                  title="BiteMatch - Food Swipe & Match with Friends / Partner"
-                >
-                  <Heart className="w-3.5 h-3.5 fill-rose-500 text-rose-500 flex-shrink-0 animate-pulse" />
-                  <span>BiteMatch</span>
                 </Link>
 
                 <Link
@@ -569,14 +555,6 @@ export default function Navbar() {
                 className="block py-2 text-base font-bold text-amber-600 hover:text-amber-700"
               >
                 🎲 Chef's Mystery Vault
-              </Link>
-              <Link
-                to="/match"
-                onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center gap-2 py-2 text-base font-bold text-rose-600 hover:text-rose-700"
-              >
-                <Heart className="w-4 h-4 fill-rose-500 text-rose-500" />
-                <span>BiteMatch (Swipe to Match)</span>
               </Link>
               <Link
                 to="/offers"

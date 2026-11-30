@@ -31,7 +31,6 @@ import SquadCartPage from './pages/SquadCartPage';
 import MealSubscriptionPage from './pages/MealSubscriptionPage';
 import PartyPlannerPage from './pages/PartyPlannerPage';
 import MysteryBoxPage from './pages/MysteryBoxPage';
-import BiteMatchPage from './pages/BiteMatchPage';
 
 export default function App() {
   const { token, isAuthenticated } = useSelector((state) => state.auth);
@@ -61,8 +60,6 @@ export default function App() {
           <Route path="/subscriptions" element={<MealSubscriptionPage />} />
           <Route path="/party-planner" element={<PartyPlannerPage />} />
           <Route path="/mystery-box" element={<MysteryBoxPage />} />
-          <Route path="/match" element={<BiteMatchPage />} />
-          <Route path="/match/:sessionCode" element={<BiteMatchPage />} />
           <Route path="/offers" element={<OffersPage />} />
           <Route path="/login" element={<LoginPage />} />
           <Route path="/register" element={<RegisterPage />} />
