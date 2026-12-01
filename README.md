@@ -4,16 +4,6 @@ A full-stack, real-time food delivery platform built as a college group project.
 
 **Tech Stack:** React + Vite + Tailwind CSS | Node.js + Express | Socket.IO | MongoDB + Mongoose
 
----
-
-## 👥 Group Members
-
-| Roll No. | Name | Role / Area |
-|----------|------|-------------|
-| **2410991296** | **Niyati Gupta** | Full Stack Architecture, Super Admin Governance, Auth & Order State Machine |
-| **2410991295** | **Nitika Chohan** | Frontend UI/UX, Customer Portal, Cart & Checkout Experience |
-| **2410991100** | **Jainisha Jain** | Restaurant Kitchen Display System (KDS), Menu Management |
-| **2410991133** | **Komal Kaur** | Delivery Fleet Console, Live Geospatial GPS Tracking & OTP Handover |
 
 ---
 
